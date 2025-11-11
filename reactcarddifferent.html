@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #card{
+                box-shadow:0 0 10px black;
+                padding:10px;
+                text-align:center;
+                height:250px;
+                width:250px;
+            }
+            #mycontainer{
+                display:flex;
+                justify-content: space-evenly;
+            }
+        </style>
+        <title>different image cards in react js</title>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+
+        <script>
+        function createCard(username,url){
+          var img= React.createElement("img",{src:url,width:"200px",height:"200px",});
+          var h2=React.createElement("h2",null,username);
+          var div=React.createElement("div",{id:"card"},[img,h2]);
+          return div;
+        }
+
+        function container(){
+            var divcontainer=React.createElement("div",{id:"mycontainer"},[
+                createCard("nature","https://th.bing.com/th?q=Nature+Tree+Desktop&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247"),
+                createCard("monsoon","https://th.bing.com/th/id/OIP.FtupyMJOro0-cbqcthi-YQHaE8?w=281&h=187&c=7&r=0&o=5&dpr=2&pid=1.7"),
+                createCard("autumn","https://th.bing.com/th/id/OIP.4bNIwIWwcZs49_l1LyaDRwHaE7?w=276&h=184&c=7&r=0&o=5&dpr=2&pid=1.7"),
+               createCard("winter","https://th.bing.com/th/id/OIP.uZY4Wh-V2fzn0JgjQNq4WwHaE5?w=270&h=180&c=7&r=0&o=5&dpr=2&pid=1.7"),
+               createCard("spring","https://th.bing.com/th/id/OIP.fb64DtX-XH-YcdRjE6wHMAHaE8?w=236&h=180&c=7&r=0&o=5&dpr=2&pid=1.7")
+        ]);
+            return divcontainer;
+        }
+          ReactDOM.render(container(),document.getElementById("root"));
+        </script>
+    </body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>react jsx elements</title>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="text/babel">
+            var h2=<h2>jsx h2 element</h2>;
+            var p= <p>jsx paragraph element</p>;
+            const button=<button>jsx button element</button>;
+        
+            ReactDOM.render([h2,p,button,h2,p,button],document.getElementById("root"));
+        </script>
+    </body>
+</html>

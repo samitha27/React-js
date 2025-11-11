@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #card{
+                box-shadow:0 0 10px black;
+                padding:10px;
+                text-align:center;
+                height:250px;
+                width:250px;
+            }
+           /* #root{
+                display:flex;
+                justify-content: space-evenly;
+            }*/
+        </style>
+        <title>card in react js</title>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script>
+          var img= React.createElement("img",{src:"https://th.bing.com/th?q=Giant+Teddy&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247",width:"200px",height:"200px",});
+          var h2=React.createElement("h2",null,"teddy");
+          var div=React.createElement("div",{id:"card"},[img,h2]);
+          var divcontainer =React.createElement("divcontainer",{style:{display:"flex",justifyContent:"space-between"}},[div,div,div,div])
+          ReactDOM.render(divcontainer,document.getElementById("root"));
+        </script>
+    </body>
+</html>

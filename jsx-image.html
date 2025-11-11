@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>react jsx elements</title>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="text/babel">
+            function createimage(){
+                return (<img 
+                src="https://th.bing.com/th/id/OIP.9Qlx3ssTRQiCxpyVFIZ6LwHaEK?w=308&h=180&c=7&r=0&o=5&dpr=2&pid=1.7"
+                 width="300"
+                 height="300" 
+                 alt="img"
+                  />
+                 );
+            }
+           
+            ReactDOM.render([createimage(),createimage()],document.getElementById("root"));
+        </script>
+    </body>
+</html>

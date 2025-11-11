@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>create card in jsx new approach</title>
+        <style>
+          #card{
+            box-shadow: 0 0 10px;
+            width:250px;
+            height:300px;
+            text-align:center; 
+            /*background-color:darkcyan;*/
+            padding:40px;
+          }
+          #container{
+            display:flex;
+            justify-content: space-around;
+           
+          }
+        </style>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="text/babel">
+            function Card(p1) {
+        return (
+          <div id="card">
+            <img
+              src={p1.url} width="200" height="200"/>
+            <h3> {p1.productname}</h3>
+            <h5>{p1.price}</h5>
+            <p>{p1.description}</p>
+          </div>
+        )
+      }
+      function Container() {
+        return (
+          <div id="container">
+            <Card productname={"tv"} url={"https://www.bhphotovideo.com/images/images2500x2500/lg_24lf452b_24_720p_led_hdtv_1248350.jpg"} price={"20000"} description={"this is LG tv"} />
+            <Card productname={"mobile"} url={"https://www.noypigeeks.com/wp-content/uploads/2023/06/vivo-V29-Lite-5G-NoypiGeeks.jpg"} price={"30000"} description={"this is android mobile"}/>
+            <Card productname={"laptop"} url={"https://www.laptopspirit.fr/comparateur/images/fiches/2/G-29813-3-asus-x571-3.jpg"}price={"70000"} description={"this is asus laptop"}/>
+            <Card productname={"tab"} url={"https://www.gsmarenabd.com/images/products/lenovo-tab-p12-pro.jpg"}price={"40000"} description={"this is a beautiful tab"}/>
+          </div>
+        )
+      }
+      ReactDOM.render(<Container />, document.getElementById("root"));
+            
+        </script>
+    </body>
+</html>

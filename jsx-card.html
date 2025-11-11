@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            #card{
+                width:300px;
+                text-align: center;
+                padding:10px;
+                box-shadow: 0 0 10px indigo;
+            }
+            #container{
+                display:flex;
+                justify-content: space-evenly;
+            }
+        </style>
+        <title>react jsx elements</title>
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="text/babel">
+            function card(){
+                return (
+                    <div id ="card"> 
+                        <img 
+                         src="https://th.bing.com/th/id/OIP.fb64DtX-XH-YcdRjE6wHMAHaE8?w=236&h=180&c=7&r=0&o=5&dpr=2&pid=1.7"
+                         width="250"
+                         height="250" 
+                        alt="img"
+                         />
+                         <h2>spring season</h2>
+                     </div> 
+                 );
+                }
+                function container(){
+                   return (
+                    <div id="container">
+                        {card()}
+                        {card()}
+                        {card()}
+                        {card()}
+                       </div>
+                    );
+                }
+           
+            ReactDOM.render(container(),document.getElementById("root"));
+        </script>
+    </body>
+</html>
